@@ -3,6 +3,7 @@
 > **Zero-proxy Cloudflare Edge API for Official RDAP Domain WHOIS, IP Ownership, Edge Geolocation & Full Parallel DNS Lookup**
 >
 > **Live Sandbox & Worker:** https://netintel-edge-api.jiratthapol.workers.dev
+> **RapidAPI Hub ($0 / $9 / $29):** https://rapidapi.com/jiratthapol/api/netintel-whois-rdap-ip-geolocation-dns-lookup
 
 ## Endpoints
 
